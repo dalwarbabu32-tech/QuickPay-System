@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile UI Clone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background-color: #ff4081;
+      color: white;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+    }
+
+    .profile-pic {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .user-info .name {
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .user-info .status {
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .grid-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s;
+    }
+
+    .grid-item img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+    }
+
+    .grid-item p {
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .grid-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-around;
+      background-color: white;
+      padding: 10px 0;
+      box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .footer-item {
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @media (min-width: 768px) {
+      .grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .profile-pic {
+        width: 40px;
+        height: 40px;
+      }
+
+      .grid-item img {
+        width: 40px;
+        height: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="header">
+  <div class="profile">
+    <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+    <div class="user-info">
+      <p class="name">Rafiqur Rahman</p>
+      <p class="status">Balance Check</p>
+    </div>
+  </div>
+  <div class="trophy-icon">🏆</div>
+</div>
+
+<div class="grid">
+  <div class="grid-item">
+    <img src="send_money_icon.png" alt="Send Money">
+    <p>Send Money</p>
+  </div>
+  <div class="grid-item">
+    <img src="mobile_recharge_icon.png" alt="Mobile Recharge">
+    <p>Mobile Recharge</p>
+  </div>
+  <div class="grid-item">
+    <img src="cash_out_icon.png" alt="Cash Out">
+    <p>Cash Out</p>
+  </div>
+  <div class="grid-item">
+    <img src="payment_icon.png" alt="Payment">
+    <p>Payment</p>
+  </div>
+  <div class="grid-item">
+    <img src="add_money_icon.png" alt="Add Money">
+    <p>Add Money</p>
+  </div>
+  <div class="grid-item">
+    <img src="pay_bill_icon.png" alt="Pay Bill">
+    <p>Pay Bill</p>
+  </div>
+  <div class="grid-item">
+    <img src="savings_icon.png" alt="Savings">
+    <p>Savings</p>
+  </div>
+  <div class="grid-item">
+    <img src="loan_icon.png" alt="Loan">
+    <p>Loan</p>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-item">
+    <p>My Offers</p>
+  </div>
+  <div class="footer-item">
+    <p>Saved Bills</p>
+  </div>
+  <div class="footer-item">
+    <p>Priyo Numbers</p>
+  </div>
+  <div class="footer-item">
+    <p>Rakibul</p>
+  </div>
+</div>
+</body>
+</html>

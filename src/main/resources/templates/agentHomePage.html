@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDCASH</title>
+
+    <link rel="stylesheet" href="/acss/astyle.css">
+</head>
+<body>
+<div class="container">
+
+
+    <header class="header">
+<!--        <div class="logo">Sonali Telecom Ltd.</div>-->
+
+        <form method="post" th:action="@{agent/checkA}">
+            <button type="submit" style="padding-right: 7px;padding-right: 7px;color: #0ea78b">Balance Check</button>
+                    <h4><span th:text="${agentBalance}"></span> BDT</h4>
+        </form>
+
+        <a href="/agentHistory">
+        <div class="button">History</div>
+        </a>
+
+        <a href="/logout">
+            <div class="button">logout</div>
+        </a>
+
+    </header>
+
+    <div class="icons">
+        <div class="icon-item">
+            <a href="/agent-cash-in">
+            <img src="/images/homeIcon/addmoney.png" alt="Cash In">
+            </a>
+            <p>CashIn</p>
+        </div>
+        <div class="icon-item">
+            <a href="/agent-transfer">
+            <img src="/images/homeIcon/payment-method.png" alt="Transfer">
+            </a>
+            <p>Transfer</p>
+        </div>
+        <div class="icon-item">
+            <img src="/images/homeIcon/recharge.png" alt="Recharge">
+            <p>V to V</p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

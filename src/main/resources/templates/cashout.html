@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BDCASH</title>
+  <link rel="shortcut icon" type="image/png" href="/images/logos/humming-bird.png" />
+  <link rel="stylesheet" href="/css/styles.min.css" />
+
+</head>
+
+<body>
+<!--<script>-->
+<!--  function enter() {-->
+<!--    fetch('/enter', { method: 'POST' })-->
+
+<!--            .then(() => alert("Successfully CashOut!"))-->
+<!--            .catch(() => alert("CashOut Failed!"));-->
+<!--  }-->
+<!--</script>-->
+
+
+<!--  Body Wrapper -->
+<div class="page-wrapper" id="main-wrapper" data-layout="vertical" data-navbarbg="skin6" data-sidebartype="full"
+     data-sidebar-position="fixed" data-header-position="fixed">
+
+  <div
+          class="position-relative overflow-hidden radial-gradient min-vh-100 d-flex align-items-center justify-content-center">
+    <div class="d-flex align-items-center justify-content-center w-100">
+
+      <div class="row justify-content-center w-100">
+        <div class="col-md-8 col-lg-6 col-xxl-3">
+          <div class="card mb-0">
+            <div class="card-body">
+
+              <p class="text-center">Cash Out</p>
+
+              <div th:if="${a==true}" class="alert alert-success" role="alert">
+                  password wrong!
+              </div>
+
+              <div th:if="${b==true}" class="alert alert-danger" role="alert">
+                  You have no sufficiant balance!
+              </div>
+
+<!--              <div th:if="${c==true}" class="alert alert-danger" role="alert">-->
+<!--                 Minimum transection amount 100tk-->
+<!--              </div>-->
+
+
+              <form method="post" th:action="@{/user/cashout}">
+                <div class="mb-3">
+                  <label for="mobile" class="form-label">Mobile</label>
+                  <input type="number" class="form-control" id="mobile" name="number" aria-describedby="emailHelp">
+                </div>
+
+                <div class="mb-4">
+                  <label for="amount" class="form-label">Amount</label>
+                  <input type="number" name="amount" class="form-control" id="amount">
+                </div>
+
+                <div class="mb-4">
+                  <label for="exampleInputPassword1" class="form-label">Password</label>
+                  <input type="password" name="password" class="form-control" id="exampleInputPassword1">
+                </div>
+
+<!--                onclick="enter()"-->
+
+                <input class="btn btn-primary w-100 py-8 fs-4 mb-4 rounded-2" value="cashout" type="submit"  />
+
+              </form>
+              <a href="user-home">
+                <button type="button" class="btn btn-light m-1">Home</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="/libs/jquery/dist/jquery.min.js"></script>
+<script src="/libs/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+</body>
+
+</html>
